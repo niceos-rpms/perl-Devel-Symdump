@@ -1,0 +1,116 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:perl-devel-symdump:perl-devel-symdump:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "coreutils",
+      "findutils",
+      "make",
+      "perl",
+      "perl(B)",
+      "perl(Carp)",
+      "perl(Config)",
+      "perl(English)",
+      "perl(Exporter)",
+      "perl(ExtUtils::MakeMaker) >= 6.76",
+      "perl(Test::Harness) >= 3.04",
+      "perl(Test::More)",
+      "perl(constant)",
+      "perl(lib)",
+      "perl(strict)",
+      "perl(vars)",
+      "perl(warnings)"
+    ],
+    "Requires": [
+      "perl(B)",
+      "perl-Devel-Symdump = 1:2.18-1",
+      "perl-Test-Harness"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/perl-Devel-Symdump@2.18-1?epoch=1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1721f52e8016e8d2d472da91c4d227a05413a4da0ce25f94fa75b134f444f4a6",
+  "metadata_format": 2,
+  "package_dir": "perl-Devel-Symdump",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/perl-Devel-Symdump.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "Devel-Symdump-2.18.tar.gz",
+        "gost12": "d7c398ef222bdc16dc5740b96675c2dfbe6f3cda7e786ec0ea31b7cae89e1a1c",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "Devel-Symdump-2.18.tar.gz",
+        "remote_url": "https://cpan.metacpan.org/authors/id/A/AN/ANDK/Devel-Symdump-2.18.tar.gz",
+        "sha256": "826f81a107f5592a2516766ed43beb47e10cc83edc9ea48090b02a36040776c0",
+        "size": 18439,
+        "token": "https://cpan.metacpan.org/authors/id/A/AN/ANDK/Devel-Symdump-2.18.tar.gz",
+        "wanted": "Devel-Symdump-2.18.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": "1",
+    "evr": "1:2.18-1",
+    "gost12": "563518a7e2c9dbcda0431cb061faa6cae464ed67faeaca89d960170740582d75",
+    "license": "GPL-1.0-or-later OR Artistic-1.0-Perl",
+    "name_tag": "perl-Devel-Symdump",
+    "preprocessed_sha256": "0384af62a9f55c1c27d463a1ad394d7fb6fc9f3a0ca7ce6efc0204bf99e47a0b",
+    "release": "1",
+    "sha256": "f6ae36a5be4c047e1ace3e0b73e6e097dd2993d75f9424d1316b71df180aebd9",
+    "summary": "A Perl module for inspecting Perl's symbol table",
+    "url": "https://metacpan.org/release/Devel-Symdump",
+    "version": "2.18"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "cpan.metacpan.org",
+      "metacpan.org"
+    ]
+  }
+}

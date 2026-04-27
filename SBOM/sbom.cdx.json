@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-Symdump"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-Symdump",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-Symdump"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:2.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f6ae36a5be4c047e1ace3e0b73e6e097dd2993d75f9424d1316b71df180aebd9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1721f52e8016e8d2d472da91c4d227a05413a4da0ce25f94fa75b134f444f4a6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-Symdump@2.18-1?epoch=1",
+      "type": "library",
+      "version": "2.18-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "826f81a107f5592a2516766ed43beb47e10cc83edc9ea48090b02a36040776c0"
+        }
+      ],
+      "name": "Devel-Symdump-2.18.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/A/AN/ANDK/Devel-Symdump-2.18.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Devel-Symdump-2.18.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/Devel-Symdump"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-Devel-Symdump",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-Devel-Symdump"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1:2.18-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f6ae36a5be4c047e1ace3e0b73e6e097dd2993d75f9424d1316b71df180aebd9"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1721f52e8016e8d2d472da91c4d227a05413a4da0ce25f94fa75b134f444f4a6"
+        }
+      ],
+      "purl": "pkg:rpm/perl-Devel-Symdump@2.18-1?epoch=1",
+      "type": "library",
+      "version": "2.18-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

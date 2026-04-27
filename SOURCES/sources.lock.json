@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "Devel-Symdump-2.18.tar.gz",
+      "gost12": "d7c398ef222bdc16dc5740b96675c2dfbe6f3cda7e786ec0ea31b7cae89e1a1c",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "Devel-Symdump-2.18.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/A/AN/ANDK/Devel-Symdump-2.18.tar.gz",
+      "sha256": "826f81a107f5592a2516766ed43beb47e10cc83edc9ea48090b02a36040776c0",
+      "size": 18439,
+      "token": "https://cpan.metacpan.org/authors/id/A/AN/ANDK/Devel-Symdump-2.18.tar.gz",
+      "wanted": "Devel-Symdump-2.18.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-Devel-Symdump",
+    "dir_policy": "spec-basename",
+    "epoch": "1",
+    "evr": "1:2.18-1",
+    "name": "perl-Devel-Symdump",
+    "release": "1",
+    "version": "2.18"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-Devel-Symdump.spec",
+    "gost12": "563518a7e2c9dbcda0431cb061faa6cae464ed67faeaca89d960170740582d75",
+    "preprocessed_sha256": "0384af62a9f55c1c27d463a1ad394d7fb6fc9f3a0ca7ce6efc0204bf99e47a0b",
+    "sha256": "f6ae36a5be4c047e1ace3e0b73e6e097dd2993d75f9424d1316b71df180aebd9"
+  }
+}
